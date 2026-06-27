@@ -18,6 +18,6 @@ from django.contrib import admin
 from django.urls import path, include
 
 urlpatterns = [
-    path('', include('scheduler_app.urls')),
+    path('', include('make_schedule_app.urls')),
 ]
 

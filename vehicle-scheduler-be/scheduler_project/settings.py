@@ -48,7 +48,8 @@ MIDDLEWARE = [
     'django.contrib.auth.middleware.AuthenticationMiddleware',
     'django.contrib.messages.middleware.MessageMiddleware',
     'django.middleware.clickjacking.XFrameOptionsMiddleware',
-    'logging_middleware.logging_middleware.LoggingMiddleware', 
+    'logging_middleware.logging_middleware.LoggingMiddleware',
+ 
 
 ]
 
